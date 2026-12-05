@@ -9,11 +9,12 @@
 <meta property="og:title" content="محمد فايز | صانع محتوى بالذكاء الاصطناعي">
 <meta property="og:description" content="فيديوهات وإعلانات بالذكاء الاصطناعي من أرض المصنع.">
 <link rel="icon" href="img/logo-monogram-avatar.png">
+<link rel="preload" href="fonts/FayezKufiCut-Regular.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="tape" aria-hidden="true"></div>
-<header class="nav">
+<header class="nav" id="nav">
   <a class="brand" href="#top" aria-label="محمد فايز"><img src="img/logo-monogram-avatar.png" alt="" width="40" height="40"><span>محمد فايز</span></a>
   <nav>
     <a href="#about">من أنا</a><a href="#services">الخدمات</a><a href="#work">الأعمال</a><a href="#clients">العملاء</a>
@@ -23,23 +24,33 @@
 
 <main id="top">
 <section class="hero">
-  <img class="hero-logo" src="img/logo-wordmark-gold.svg" alt="محمد فايز" width="520">
-  <p class="kicker">صانع محتوى بالذكاء الاصطناعي</p>
-  <h1>بحوّل فكرتك لفيديو أو صورة<br>جاهزة للنشر</h1>
-  <p class="lead">من أرض المصنع لشاشة الموبايل. إعلانات وفيديوهات قصيرة بإيد مهندس إنتاج، بتوصّل الفكرة وتشد المتابع.</p>
-  <div class="cta">
-    <a class="btn" href="https://wa.me/201099665541?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83%20%D8%B9%D9%86%20%D8%B4%D8%BA%D9%84." rel="noopener">ابعتلي على واتساب</a>
-    <a class="btn ghost" href="#work">شوف الأعمال</a>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-in">
+    <img class="hero-logo" src="img/logo-wordmark-gold.svg" alt="محمد فايز" width="520" height="150">
+    <div class="hero-rule" aria-hidden="true"></div>
+    <p class="kicker">صانع محتوى بالذكاء الاصطناعي</p>
+    <h1>بحوّل فكرتك لفيديو أو صورة<br>جاهزة للنشر</h1>
+    <p class="lead">من أرض المصنع لشاشة الموبايل. إعلانات وفيديوهات قصيرة بإيد مهندس إنتاج، بتوصّل الفكرة وتشد المتابع.</p>
+    <div class="cta">
+      <a class="btn" href="https://wa.me/201099665541?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D9%85%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83%20%D8%B9%D9%86%20%D8%B4%D8%BA%D9%84." rel="noopener">ابعتلي على واتساب</a>
+      <a class="btn ghost" href="#work">شوف الأعمال</a>
+    </div>
   </div>
+  <a class="scroll-hint" href="#about" aria-label="انزل تحت"><span></span></a>
 </section>
 
 <section id="about" class="sec">
   <h2>من أنا</h2>
-  <div class="about-wrap"><figure class="portrait"><img src="media/portrait.jpg" alt="م/ محمد فايز أحمد" width="485" height="684" loading="lazy"><span class="ptape" aria-hidden="true"></span></figure><div class="about">
+  <div class="about-wrap"><figure class="portrait"><img src="media/portrait.jpg" alt="م/ محمد فايز أحمد" width="679" height="915" loading="lazy" decoding="async"><span class="ptape" aria-hidden="true"></span></figure><div class="about">
     <p>أنا <b>م/ محمد فايز أحمد</b>، مدير إنتاج في مصنع ثلاجات، مسؤول عن قسم التجميع النهائي والتغليف. بشتغل كل يوم وسط خطوط الإنتاج، وده اللي بيدّي محتواي طعم مختلف.</p>
     <p>بجانب شغلي بصنع محتوى بالذكاء الاصطناعي: فيديوهات هندسة وجودة، قصص رعب، وإعلانات لشركات. بكتب الفكرة وأخرجها وأراجعها بنفسي، والأدوات بتساعدني أخلّصها أسرع.</p>
     <ul class="chips"><li>هندسة إنتاج</li><li>فيديو بالذكاء الاصطناعي</li><li>كتابة وإخراج</li><li>مونتاج وصوت</li></ul>
   </div></div>
+  <ul class="stats">
+    <li class="stat"><b data-count="3">٣</b><span>حلقات سلسلة الجودة</span></li>
+    <li class="stat"><b data-count="2">٢</b><span>قصص رعب</span></li>
+    <li class="stat"><b data-count="4">٤</b><span>شركات اشتغلت معاها</span></li>
+  </ul>
 </section>
 
 <div class="tape thin" aria-hidden="true"></div>
@@ -62,9 +73,8 @@
     <button class="tab on" data-f="all">الكل</button>
     <button class="tab" data-f="qc">الجودة من أرض المصنع</button>
     <button class="tab" data-f="horror">قصص رعب</button>
-    
   </div>
-  <div id="gallery" class="grid3"></div>
+  <div id="gallery" class="works"></div>
   <p class="note">الفيديوهات والصور من إنتاج مساعد ذكاء اصطناعي بإشراف م/ محمد فايز أحمد. الأرقام والأمثلة في سلسلة الجودة توضيحية.</p>
 </section>
 
