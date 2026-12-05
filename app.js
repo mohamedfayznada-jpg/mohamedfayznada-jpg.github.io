@@ -74,14 +74,16 @@ function workCard(w){
   return b;
 }
 
-function featured(w){
+function featured(w,pos,total){
   const f=document.createElement('article');
   f.className='featured rv-s';
   f.innerHTML='<div class="fthumb"><img src="'+e(w.poster)+'" alt="'+e(w.title)+'">'
     +'<span class="fbadge">الحلقة الافتتاحية</span>'
     +'<span class="play fplay" aria-hidden="true">▶</span></div>'
     +'<div class="fmeta"><p class="eyebrow">'+e(w.tag)+'</p><h3>'+e(w.title)+'</h3>'
-    +'<p>'+e(w.desc||'')+'</p><button class="btn" type="button">شوف الحلقة</button></div>';
+    +'<p>'+e(w.desc||'')+'</p>'
+    +'<p class="fdet">'+(w.dur?'المدة <b dir="ltr">'+e(w.dur)+'</b> · ':'')+ar(pos)+' من '+ar(total)+' في السلسلة</p>'
+    +'<button class="btn" type="button">شوف الحلقة</button></div>';
   const th=f.querySelector('.fthumb');
   th.onclick=()=>open(w);
   f.querySelector('.fmeta .btn').onclick=()=>open(w);
@@ -111,7 +113,10 @@ function render(f){
   g.innerHTML='';
   const list=WORKS.filter(w=>f==='all'||w.type===f);
   const feat=list.find(w=>w.featured);
-  if(feat)g.appendChild(featured(feat));
+  if(feat){
+    const same=WORKS.filter(w=>w.type===feat.type);
+    g.appendChild(featured(feat,same.indexOf(feat)+1,same.length));
+  }
   GROUPS.forEach(gr=>{
     const items=list.filter(w=>w.type===gr.k&&w!==feat);
     if(!items.length)return;
