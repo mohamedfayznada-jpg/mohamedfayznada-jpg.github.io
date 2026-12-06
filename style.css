@@ -9,11 +9,11 @@
 @font-face{font-family:'Noto Kufi';src:url(fonts/NotoKufi-700.ttf) format('truetype');font-weight:700;font-display:swap}
 
 :root{
-  --ink:#050505;
-  --ink2:#0b0b0b;
+  --ink:#153E40;
+  --ink2:#204E4F;
   --bone:#F3EEE2;
   --muted:#9C9E9A;
-  --gold:#F2C14E;
+  --gold:#F5C542;
   --caution:#FFD400;
   --line:rgba(243,238,226,.12);
   --fd:'Fayez Kufi',system-ui,sans-serif;
@@ -331,3 +331,6 @@ ul{list-style:none}
   .tile:hover,.tile:focus-visible{transform:none}
   .cursor{display:none}
 }
+
+/* Approved petrol and gold palette B */
+:root{--gold:#F5C542;--line:rgba(245,197,66,.22)}.top{backdrop-filter:blur(12px)}.hero-v{opacity:.75}.logos li,.svc li,.counters{background:var(--ink2)}.logos li img{filter:none}.tab,.lead,.cue,.ftr-links,.copy{color:var(--muted)}.bigline,.tags{color:var(--bone)}.tag{color:#fff}.tag .cl{color:#F5C542}.tag .ti{color:#fff}.player-box{background:var(--ink2)}.contact{background:var(--ink2)}:root{--ink:#153E40;--ink2:#204E4F;--bone:#FBF0DC;--muted:#D0DCD5}.top,.top.scrolled{background:rgba(21,62,64,.95)}.veil{background:linear-gradient(90deg,rgba(21,62,64,.22),rgba(21,62,64,.52) 45%,rgba(21,62,64,.92)),linear-gradient(0deg,#153E40,transparent 85%)}.logos li{background:#123234}.lead{color:#D0DCD5}
