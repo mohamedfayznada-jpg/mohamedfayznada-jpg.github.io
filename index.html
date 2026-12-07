@@ -9,8 +9,13 @@
 <link rel="stylesheet" href="style.css?v=8">
 <style>/* card titles: Noto Kufi Arabic (Fayez Kufi's ح+ل reads like «ملف» at card size) */
 @font-face{font-family:'Noto Kufi Arabic';src:url(fonts/NotoKufi-400.ttf) format('truetype');font-weight:400;font-style:normal;font-display:swap}
-.pcap b{font-family:'Noto Kufi Arabic',var(--display);letter-spacing:0}
-</style></head>
+.pcap b{font-family:'Noto Kufi Arabic',var(--display);letter-spacing:0;min-height:calc(1.65em*2)}
+</style><!-- NOTE: card-title CSS lives in the <style> block below, not in style.css, on purpose.
+     (1) Fayez Kufi draws ح+ل so «الحلقة» reads like «الملفقة» at card size, so card titles use
+     Noto Kufi Arabic while headings and the logo keep Fayez Kufi.
+     (2) GitHub's file editor hangs on style.css (huge base64 font payloads), so small overrides go inline here.
+     min-height = 2 caption lines, so every card in a row is the same height. -->
+</head>
 <body>
 <header class="top" id="top">
   <a class="brand" href="#top" aria-label="MF Mohamed Fayez"><img src="img/mf-logo.webp" alt="MF Mohamed Fayez" width="86" height="80"></a>
