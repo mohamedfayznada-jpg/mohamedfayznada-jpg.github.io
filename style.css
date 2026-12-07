@@ -119,3 +119,6 @@ h1{font-family:var(--display);font-weight:400;line-height:1.45;display:flex;flex
 .skills{display:flex;flex-wrap:wrap;gap:9px 8px;margin-top:12px}
 .skills li{background:var(--ink);color:var(--cream);padding:4px 14px 7px;border-radius:999px;font-family:var(--display);font-size:17px;line-height:1.7}
 .skills li i{display:none}
+
+.brand{display:block;line-height:0}.brand img{height:80px;width:auto;display:block}@media(max-width:700px){.brand img{height:62px}}
+.cut{height:auto}
