@@ -92,5 +92,22 @@
   })});
 })();
 </script>
+<style id="type-reem-kufi">
+/* Arabic typeface = Reem Kufi 400 (Mohamed's decision, 9 Dec 2026). Appended here at the end of
+   the document so it wins over the rules above; the older Noto Kufi Arabic card-title rule in
+   <head> is superseded and can be deleted next time that block is edited.
+   Arabic subset only (unicode-range), so Latin text keeps exactly the font it already had.
+   Reem Kufi is narrow: at large sizes letters and words close up, so word-spacing is widened and
+   the hero size is capped -- the typeface itself is never swapped. letter-spacing stays 0 on
+   Arabic: it breaks the joins between letters in Chrome.
+   The logo (img/mf-logo.webp) is Fayez Kufi artwork, not live text, and stays untouched. */
+@font-face{font-family:'Reem Kufi';src:url(https://fonts.gstatic.com/s/reemkufi/v28/2sDPZGJLip7W2J7v7wQZZE1I0yCmYzzQtuZnIGOV35Gu.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+:root{--display:'Reem Kufi','Fayez Kufi','Cairo',sans-serif;--body:'Reem Kufi','Cairo',sans-serif}
+.pcap b{font-family:var(--display);letter-spacing:0;min-height:calc(1.65em*2)}
+h1,.l1,.l2,.l3,.sec-head h2{word-spacing:.18em;letter-spacing:0;line-height:1.5}
+.note h3,.note p,.n-thanks h3,.skills li,.nav a,.wa,.modal-meta{word-spacing:.18em}
+.pcap b{word-spacing:.18em}
+.l2{font-size:clamp(64px,7vw,96px)}
+</style>
 </body>
 </html>
