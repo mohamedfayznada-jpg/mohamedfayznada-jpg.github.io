@@ -1,0 +1,23 @@
+name: fetch-portfolio-video
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download the portfolio master from filebin
+        run: |
+          mkdir -p media/full
+          curl -sL --fail --retry 3 -o media/full/portfolio-2026.mp4 "https://filebin.net/mf-fayez-2026/mf-portfolio-master-9x16.mp4"
+          ls -l media/full/portfolio-2026.mp4
+          head -c 12 media/full/portfolio-2026.mp4 | od -c | head -2
+      - name: Commit the video
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add media/full/portfolio-2026.mp4
+          git commit -m "portfolio: master video 9x16 (permanent copy in repo)"
+          git push
